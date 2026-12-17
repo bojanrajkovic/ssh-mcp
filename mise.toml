@@ -6,7 +6,7 @@ go = "1.27.5"
 "aqua:zizmorcore/zizmor" = "1.33.1"
 "go:golang.org/x/tools/gopls" = "latest"
 "go:golang.org/x/vuln/cmd/govulncheck" = "latest"
-lefthook = "2.3.2"
+lefthook = "2.3.3"
 
 [tasks.fmt]
 description = "Format Go code with gofumpt"
